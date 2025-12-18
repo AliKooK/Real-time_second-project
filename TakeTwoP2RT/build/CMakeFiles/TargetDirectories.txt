@@ -1,0 +1,3 @@
+/home/ali/university/RealTime/Project2/saqerfc/TakeTwoP2RT/build/CMakeFiles/p2rt.dir
+/home/ali/university/RealTime/Project2/saqerfc/TakeTwoP2RT/build/CMakeFiles/edit_cache.dir
+/home/ali/university/RealTime/Project2/saqerfc/TakeTwoP2RT/build/CMakeFiles/rebuild_cache.dir

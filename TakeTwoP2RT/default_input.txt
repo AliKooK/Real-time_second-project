@@ -1,0 +1,69 @@
+# ================================================
+# Robot Emergency Building Search - Input Configuration
+# Lines starting with # are comments and will be skipped
+# ================================================
+
+# ----- BUILDING DIMENSIONS -----
+# Width (X dimension) [5-100]
+20
+
+# Depth (Y dimension) [5-100]
+20
+
+# Height - Number of floors [2-20]
+8
+
+# Obstacle Ratio % [10-80] - percentage of cells that are obstacles
+20
+
+# Number of Survivors [1-100] - people to rescue in the building
+30
+
+# ----- PLANNER SELECTION -----
+# Algorithm choice:
+#   0 = A* Coverage (systematic grid coverage)
+#   1 = Genetic Algorithm (evolves paths toward survivors)
+#   2 = Both (run both and compare)
+2
+
+# ----- GENETIC ALGORITHM PARAMETERS -----
+# GA population size (number of candidate solutions, minimum 4)
+100
+
+# GA generations (number of evolution cycles, minimum 1)
+250
+
+# GA mutation rate (0.0 to 1.0)
+0.05
+
+# GA crossover rate (0.0 to 1.0)
+0.80
+
+# GA elitism rate (0.0 to 0.5) - percentage of top chromosomes preserved
+# Default 0.10 means top 10% are kept unchanged each generation
+0.10
+
+# GA waypoint count (path waypoints, minimum 3)
+40
+
+# ----- FITNESS WEIGHTS -----
+# Weight w1 - survivors fed (higher = prioritize rescues)
+5.0
+
+# Weight w2 - coverage (higher = prioritize exploration)
+2.0
+
+# Weight w3 - path length penalty (higher = prefer shorter paths)
+1.0
+
+# Weight w4 - risk/time penalty
+1.0
+
+# ----- A* COVERAGE TIME BUDGET -----
+# Maximum steps for A* algorithm [1000-1000000]
+# Recommended: 5 min at ~300 steps/sec = ~90000 steps
+100000
+
+# ----- MULTI-ROBOT CONFIGURATION -----
+# Number of robots (1-8) - press keys 1-8 during visualization to follow
+8
